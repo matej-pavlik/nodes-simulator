@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+@import 'tailwindcss';
+
+body {
+  background: var(--color-gray-100);
+}
+
+@theme {
+  --breakpoint-xs: 480px;
+  --animate-fade-in: fade-in 0.5s ease-out forwards;
+  --font-sans: 'Geist', sans-serif;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@utility animation-delay-* {
+  animation-delay: calc(--value(integer) * 1ms);
+}
+
+@utility scrollbar-gutter {
+  scrollbar-gutter: stable;
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+}
